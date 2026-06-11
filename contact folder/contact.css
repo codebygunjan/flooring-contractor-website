@@ -1,0 +1,854 @@
+/* ===== CSS Boilerplate ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+html body {
+  height: 100vh;
+  width: 100%;
+}
+
+body {
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  display: flex;
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(2px);
+  padding: 15px 10px;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  width: 100%;
+  color: #fff;
+  text-shadow: 3px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.logo {
+  padding-right: 10%;
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-style: italic;
+}
+nav .nav-menu {
+  display: flex;
+  justify-content: space-around;
+  gap: 50px;
+}
+
+.nav-menu a {
+  font-size: 20px;
+  font-weight: 400;
+  text-transform: capitalize;
+  color: #fff;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s ease;
+}
+
+.nav-menu a:hover {
+  font-size: 20px;
+  font-weight: 400;
+  text-transform: capitalize;
+  color: lavender;
+  text-decoration: none;
+  border-bottom: 2px solid lavender;
+}
+.nav-menu a:active {
+  border-bottom: 2px solid transparent;
+}
+
+.contact-hero {
+  background-image: url("https://radyinterior.ae/wp-content/uploads/2025/10/Modern-Banquet-Hall-Design-Ideas.jpeg");
+  height: 75vh;
+  background-size: cover;
+  background-position: bottom;
+  width: 100%;
+  position: relative;
+  filter: brightness(1.3);
+  z-index: 1;
+}
+
+.contact-hero::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  height: 75vh;
+  width: 100%;
+  z-index: -1;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.contact-hero .overlay {
+  text-align: center;
+  padding-top: 13%;
+}
+
+.overlay h1 {
+  font-size: 60px;
+  padding: 10px 0;
+  color: #fff;
+}
+.overlay p {
+  font-size: 16px;
+  padding-top: 5px;
+  color: rgb(164, 164, 164);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.overlay #que {
+  color: #dedede;
+  font-size: 22px;
+}
+
+button {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 40px 10px;
+}
+
+.contact .contact-info {
+  width: 35%;
+  padding: 20px 10px;
+  background-color: #fff8f0;
+  border-radius: 7px;
+  margin-left: 10px;
+  border: 1px solid #ffd18d;
+}
+
+.contact-info h2 {
+  font-size: 30px;
+  white-space: nowrap;
+  padding: 30px 10px;
+  border-bottom: 5px solid #ffd18d;
+}
+
+.contact-info .info-box {
+  display: flex;
+  align-items: center;
+  padding: 15px 0;
+  gap: 15px;
+}
+
+.info-box .icon {
+  border: 1px solid #ff9800;
+  padding: 10px;
+  color: #fff;
+  font-size: 22px;
+  background-color: #ffaa2b;
+  border-radius: 50px;
+  text-align: center;
+  margin-left: 10px;
+}
+
+.info-box h4 {
+  font-size: 22px;
+  font-weight: 700;
+}
+.info-box p {
+  font-size: 15px;
+  color: #222;
+  padding: 5px 0;
+}
+.contact .contact-form {
+  width: 60%;
+  background-color: #fff8f0;
+  border-radius: 7px;
+  border: 1px solid #ffd18d;
+}
+
+.contact-form {
+  padding: 20px 10px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 5px;
+}
+
+form .together {
+  display: flex;
+  flex-grow: 2;
+  width: 100%;
+  gap: 20px;
+}
+.together input {
+  flex: 1;
+  padding: 12px 10px;
+  outline: none;
+  font-size: 15px;
+  display: flex;
+  border: 1px solid #ddd;
+}
+
+select {
+  padding: 10px;
+  outline: none;
+  border: 1px solid #ddd;
+}
+
+textarea {
+  padding: 10px;
+  outline: none;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.contact-form h2 {
+  font-size: 35px;
+  padding: 30px 0;
+}
+
+footer {
+  background-color: #0b1a2e;
+  color: gray;
+  padding: 70px 15px 10px 15px;
+  margin-top: 30px;
+}
+
+.footer-sec {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 30px;
+}
+
+.footer-sec .sec-1 {
+  width: 25%;
+}
+.footer-sec .sec-1 h2 {
+  padding-top: 60px;
+  font-size: 30px;
+  white-space: nowrap;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-style: italic;
+  color: #fff;
+}
+.footer-sec .sec-1 p {
+  color: #989d9e;
+  padding: 10px 0;
+  font-size: 15px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.footer-sec h3 {
+  color: #eaeaea;
+  font-size: 23px;
+  padding: 15px 5px;
+  text-transform: capitalize;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.footer-sec li {
+  color: #00bfff;
+  font-size: 15px;
+  margin-left: 10px;
+  padding: 4px;
+}
+
+.footer-sec a {
+  color: #86aab6;
+  text-decoration: none;
+  font-size: 15px;
+  text-transform: capitalize;
+}
+.footer-sec a:hover {
+  color: #00bfff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+footer .f {
+  color: #86aab6;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px;
+}
+
+@media (max-width: 900px) and (min-width: 600px) {
+  .logo {
+    padding-right: 7%;
+    font-size: 20px;
+  }
+  nav .nav-menu {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+  }
+
+  .nav-menu a {
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #fff;
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s ease;
+  }
+
+  .nav-menu a:hover {
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: lavender;
+    text-decoration: none;
+    border-bottom: 2px solid lavender;
+  }
+
+  footer {
+    background-color: #0b1a2e;
+    color: gray;
+    padding: 70px 5px 10px 5px;
+    margin-top: 30px;
+  }
+
+  .footer-sec {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .footer-sec .sec-1 {
+    width: 22%;
+  }
+  .footer-sec .sec-1 h2 {
+    padding-top: 40px;
+    font-size: 18px;
+  }
+  .footer-sec .sec-1 p {
+    color: #989d9e;
+    padding: 10px 0;
+    font-size: 10px;
+    font-family:
+      "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  }
+
+  .footer-sec h3 {
+    color: #eaeaea;
+    font-size: 15px;
+    padding: 15px 5px;
+    text-transform: capitalize;
+    font-family:
+      "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  }
+
+  .footer-sec li {
+    color: #00bfff;
+    font-size: 7px;
+    margin-left: 6px;
+    padding: 4px;
+  }
+
+  .footer-sec a {
+    color: #86aab6;
+    text-decoration: none;
+    font-size: 7px;
+    text-transform: capitalize;
+  }
+  .footer-sec a:hover {
+    color: #00bfff;
+    text-decoration: none;
+    font-size: 7px;
+  }
+
+  footer .f {
+    color: #86aab6;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+  }
+
+  .contact-hero {
+    background-image: url("https://radyinterior.ae/wp-content/uploads/2025/10/Modern-Banquet-Hall-Design-Ideas.jpeg");
+    height: 55vh;
+    background-size: cover;
+    background-position: bottom;
+    width: 100%;
+    position: relative;
+    filter: brightness(1.3);
+    z-index: 1;
+  }
+
+  .contact-hero::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 55vh;
+    width: 100%;
+    z-index: -1;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+
+  .contact-hero .overlay {
+    text-align: center;
+    padding-top: 30%;
+  }
+
+  .overlay h1 {
+    font-size: 50px;
+    padding: 10px 0;
+    color: #fff;
+  }
+  .overlay p {
+    font-size: 16px;
+    padding-top: 5px;
+    color: rgb(164, 164, 164);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .overlay #que {
+    color: #dedede;
+    font-size: 15px;
+  }
+
+  button {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: auto;
+    transition: 0.3s;
+    font-size: 10px;
+  }
+
+  button:hover {
+    transform: translateY(-3px);
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 10px;
+  }
+
+  .contact .contact-info {
+    width: 70%;
+    padding: 20px 10px;
+    background-color: #fff8f0;
+    border-radius: 7px;
+    margin-left: 10px;
+    border: 1px solid #ffd18d;
+  }
+
+  .contact-info h2 {
+    font-size: 30px;
+    white-space: nowrap;
+    padding: 20px 5px;
+    border-bottom: 5px solid #ffd18d;
+  }
+
+  .contact-info .info-box {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    gap: 15px;
+  }
+
+  .info-box .icon {
+    border: 1px solid #ff9800;
+    padding: 7px;
+    color: #fff;
+    font-size: 15px;
+    background-color: #ffaa2b;
+    border-radius: 50px;
+    text-align: center;
+    margin-left: 5px;
+  }
+
+  .info-box h4 {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .info-box p {
+    font-size: 12px;
+    color: #222;
+    padding: 5px 0;
+  }
+  .contact .contact-form {
+    width: 70%;
+    background-color: #fff8f0;
+    border-radius: 7px;
+    border: 1px solid #ffd18d;
+  }
+
+  .contact-form {
+    padding: 10px 5px;
+  }
+
+  .contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 5px;
+  }
+
+  form .together {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 0;
+    width: 100%;
+    gap: 7px;
+  }
+  .together input {
+    flex: none;
+    padding: 10px 5px;
+    outline: none;
+    font-size: 10px;
+    display: flex;
+    border: 1px solid #ddd;
+  }
+
+  select {
+    padding: 10px;
+    outline: none;
+    width: 100%;
+    font-size: 10px;
+    border: 1px solid #ddd;
+  }
+
+  textarea {
+    padding: 7px;
+    outline: none;
+    width: 100%;
+    border: 1px solid #ddd;
+    font-size: 10px;
+  }
+
+  .contact-form h2 {
+    font-size: 30px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 559px) {
+  nav {
+    box-shadow: none;
+  }
+
+  .logo {
+    font-size: 20px;
+    font-weight: 600;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px);
+    text-transform: capitalize;
+    font-style: italic;
+  }
+  nav .nav-menu {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 40px;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(20px);
+    padding: 5px 10px;
+    gap: 10px;
+  }
+
+  .nav-menu a {
+    font-size: 15px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #fff;
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s ease;
+  }
+
+  .nav-menu a:hover {
+    font-size: 15px;
+  }
+  .nav-menu a:active {
+    border-bottom: 2px solid transparent;
+  }
+
+  footer {
+    padding: 50px 5px 10px 5px;
+    margin-top: 30px;
+  }
+
+  .footer-sec {
+    display: flex;
+    /* display: flex; */
+    /* flex-direction: column; */
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .footer-sec .sec-1 {
+    width: 25%;
+  }
+  .footer-sec .sec-1 h2 {
+    padding-top: 40px;
+    font-size: 10px;
+  }
+  .footer-sec .sec-1 p {
+    color: #989d9e;
+    padding: 10px 0;
+    font-size: 7px;
+    font-family:
+      "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  }
+
+  .footer-sec h3 {
+    color: #eaeaea;
+    font-size: 8px;
+    padding: 15px 3px;
+    text-transform: capitalize;
+    font-family:
+      "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+      "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  }
+
+  .footer-sec li {
+    color: #00bfff;
+    font-size: 8px;
+    margin-left: 7px;
+    padding: 4px;
+  }
+
+  .footer-sec a {
+    color: #86aab6;
+    text-decoration: none;
+    font-size: 8px;
+    text-transform: capitalize;
+  }
+  .footer-sec a:hover {
+    color: #00bfff;
+    text-decoration: none;
+    font-size: 8px;
+  }
+
+  footer .f {
+    color: #86aab6;
+    font-size: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+  }
+
+  .contact-hero {
+    background-image: url("https://radyinterior.ae/wp-content/uploads/2025/10/Modern-Banquet-Hall-Design-Ideas.jpeg");
+    height: 55vh;
+    background-size: cover;
+    background-position: bottom;
+    width: 100%;
+    position: relative;
+    filter: brightness(1.3);
+    z-index: 1;
+  }
+
+  .contact-hero::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 55vh;
+    width: 100%;
+    z-index: -1;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+
+  .contact-hero .overlay {
+    text-align: center;
+    padding-top: 30%;
+  }
+
+  .overlay h1 {
+    font-size: 50px;
+    padding: 10px 0;
+    color: #fff;
+  }
+  .overlay p {
+    font-size: 16px;
+    padding-top: 5px;
+    color: rgb(164, 164, 164);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .overlay #que {
+    color: #dedede;
+    font-size: 15px;
+  }
+
+  button {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: auto;
+    transition: 0.3s;
+    font-size: 10px;
+  }
+
+  button:hover {
+    transform: translateY(-3px);
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 10px;
+  }
+
+  .contact .contact-info {
+    width: 90%;
+    padding: 20px 10px;
+    background-color: #fff8f0;
+    border-radius: 7px;
+    margin-left: 10px;
+    border: 1px solid #ffd18d;
+  }
+
+  .contact-info h2 {
+    font-size: 25px;
+    white-space: nowrap;
+    padding: 20px 5px;
+    border-bottom: 5px solid #ffd18d;
+  }
+
+  .contact-info .info-box {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    gap: 15px;
+  }
+
+  .info-box .icon {
+    border: 1px solid #ff9800;
+    padding: 7px;
+    color: #fff;
+    font-size: 15px;
+    background-color: #ffaa2b;
+    border-radius: 50px;
+    text-align: center;
+    margin-left: 5px;
+  }
+
+  .info-box h4 {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .info-box p {
+    font-size: 12px;
+    color: #222;
+    padding: 5px 0;
+  }
+  .contact .contact-form {
+    width: 90%;
+    background-color: #fff8f0;
+    border-radius: 7px;
+    border: 1px solid #ffd18d;
+  }
+
+  .contact-form {
+    padding: 10px 5px;
+  }
+
+  .contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 5px;
+  }
+
+  form .together {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 0;
+    width: 100%;
+    gap: 7px;
+  }
+  .together input {
+    flex: none;
+    padding: 10px 5px;
+    outline: none;
+    font-size: 10px;
+    display: flex;
+    border: 1px solid #ddd;
+  }
+
+  select {
+    padding: 10px;
+    outline: none;
+    width: 100%;
+    font-size: 10px;
+    border: 1px solid #ddd;
+  }
+
+  textarea {
+    padding: 7px;
+    outline: none;
+    width: 100%;
+    border: 1px solid #ddd;
+    font-size: 10px;
+  }
+
+  .contact-form h2 {
+    font-size: 25px;
+    padding: 10px;
+  }
+}
